@@ -1,4 +1,4 @@
-# README (FR)
+# README
 
 ## Installation de Ryujinx via le fichier .zip fourni
 
